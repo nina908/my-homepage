@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <!-- 让手机按设备宽度渲染，不然会被当成桌面页缩小显示 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>nina908 · 个人主页</title>
+  <style>
+    /* 让 width/height 包含 padding 和 border（默认是不包含的） */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #fafafa;
+    }
+    /* 居中容器：最多 720px 宽，左右自动留白 */
+    .wrap { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
+    /* flex：一行排列、垂直居中、间距 24px */
+    .hero { display: flex; align-items: center; gap: 24px; }
+    .avatar { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .tagline { color: #555; margin: 0; }
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      margin-top: 20px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+    }
+    h2 { font-size: 18px; margin: 0 0 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .chips li { background: #eef2ff; color: #3730a3; padding: 4px 12px; border-radius: 999px; font-size: 14px; }
+    a { color: #2563eb; }
+    footer { color: #888; font-size: 13px; text-align: center; margin-top: 32px; }
+    /* 窄屏：头部改为竖向排列 */
+    @media (max-width: 480px) {
+      .hero { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <!-- TODO: 换成你自己的名字、介绍、头像 -->
+    <header class="hero">
+      <img class="avatar" src="avata.jpg" alt="nina908的头像" />
+      <div>
+        <h1>nina908</h1>
+        <p class="tagline">计算机专业学生，正在学 Web 全栈，目标：做出能上线的作品。</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>关于我</h2>
+        <p>软件工程专业学生，正在系统学习 Web 全栈（HTML / CSS / JavaScript）</p>
+      </section>
+
+      <section class="card">
+        <h2>技能</h2>
+        <ul class="chips">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Git（学习中）</li>
+          <li>JavaScript</li>
+          <li>React</li>
+          <li>Node.js</li>
+          <li>MySQL(学习中）</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>接下来要做</h2>
+        <ul>
+          <li>待办清单 App（第 3–4 周）</li>
+          <li>React 笔记应用（第 7–8 周）</li>
+          <li>全栈主作品（第 11–12 周）</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      我的代码：<a href="https://github.com/nina908" target="_blank" rel="noreferrer">GitHub</a>
+    </footer>
+  </div>
+</body>
+</html>
