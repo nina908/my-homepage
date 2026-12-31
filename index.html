@@ -12,9 +12,11 @@
       margin: 0;
       font-family: system-ui, -apple-system, "Microsoft YaHei", sans-serif;
       line-height: 1.6;
-      color: #222;
+      color: #222;  
       background: #fafafa;
     }
+    /*图片自适应*/
+    img { max-width: 100%; height: auto; }
     /* 居中容器：最多 720px 宽，左右自动留白 */
     .wrap { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
     /* flex：一行排列、垂直居中、间距 24px */
@@ -35,7 +37,11 @@
     a { color: #2563eb; }
     footer { color: #888; font-size: 13px; text-align: center; margin-top: 32px; }
     /* 窄屏：头部改为竖向排列 */
-    @media (max-width: 480px) {
+    @media (max-width: 768px) {
+      .wrap { padding: 24px 16px; }
+      h1 { font-size: 24px; }
+    }
+    @media (max-width: 475px) {
       .hero { flex-direction: column; text-align: center; }
     }
   </style>
@@ -62,11 +68,9 @@
         <ul class="chips">
           <li>HTML</li>
           <li>CSS</li>
-          <li>Git（学习中）</li>
-          <li>JavaScript</li>
-          <li>React</li>
-          <li>Node.js</li>
-          <li>MySQL(学习中）</li>
+          <li>Git(学习中)</li>
+          <li>JavaScript(学习中)</li>
+          <li>React(学习中)</li>
         </ul>
       </section>
 
